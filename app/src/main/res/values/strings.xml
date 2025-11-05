@@ -1,3 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">MiApp</string>
+    <string name="welcome_text">Bienvenido a MiApp</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="register_button">Registrarse</string>
+
+    <!-- AuthActivity strings -->
+    <string name="auth_title">Identifícate</string>
+    <string name="hint_username">Nombre de usuario</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="access_button">Acceder</string>
+    <string name="forgot_password">He olvidado mi contraseña</string>
+    <string name="register_link">¿No tienes cuenta? Regístrate aquí</string>
+
+    <!-- Toast messages -->
+    <string name="forgot_password_toast">Funcionalidad de recuperación de contraseña (demo)</string>
+    <string name="register_link_toast">Ir a registro (demo)</string>
+
+    <!-- Profile strings -->
+    <string name="profile_image_desc">Imagen de perfil</string>
+    <string name="profile_username_placeholder">Usuario Ejemplo</string>
+    <string name="label_age">Edad:</string>
+    <string name="label_email">Email:</string>
+    <string name="label_location">Ubicación:</string>
+    <string name="logout_button">Cerrar sesión</string>
+    <string name="profile_age_value">22</string>
+    <string name="profile_email_value">usuario@ejemplo.com</string>
+    <string name="profile_location_value">Ciudad ejemplo</string>
+    <string name="footer_copyright">Todos los derechos reservados ©</string>
 </resources>
